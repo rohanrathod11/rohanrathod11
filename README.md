@@ -3,8 +3,8 @@
 **Trader. Builder. Founder.** London, UK.
 
 A decade across quantitative trading, fintech, and DeFi. Currently building
-[TradePolaris](https://tradepolaris.com), infrastructure to help investment
-teams move from an idea to a deployed strategy.
+[TradePolaris](https://tradepolaris.com), the financial risk and research
+terminal built for investment desks.
 
 IIT Bombay · Computer Science & Engineering.
 
@@ -12,22 +12,28 @@ IIT Bombay · Computer Science & Engineering.
 
 ## now_building
 
-Turning an investment idea into a strategy means defining the rules, testing
-the assumptions, understanding the portfolio impact, and managing what
-happens after deployment.
+### [TradePolaris](https://tradepolaris.com)
 
-**TradePolaris** connects that process:
+**Financial risk and research terminal, for investment desks and anyone with
+a portfolio.**
 
-- **Vega** — turns questions into sourced research and helps develop testable strategies, with charts, underlying data, and cited sources.
-- **Strategy testing** — evaluates explicit trading rules on unseen historical data through walk-forward backtesting, realistic costs, and overfitting checks.
-- **Aegis** — the portfolio construction and risk engine. Combines constrained portfolio optimisation, factor-risk decomposition, VaR/CVaR, scenario stress testing, and ongoing risk monitoring to assess how a strategy changes the book and how the resulting portfolio behaves under stress.
+Portfolio risk that recalculates as your book moves, research with a source
+on every claim, and backtests graded on data the strategy never saw.
 
-**Broker-connected execution is the next layer:** carrying strategy rules
-and portfolio constraints through to deployment.
+- **Aegis for risk.** VaR and CVaR, factor exposure, concentration, stress
+  losses and limit breaches on the book you hold, recalculated every time the
+  portfolio changes.
+- **Vega for research.** An AI analyst that answers with a chart and a source
+  for each claim, from filings, earnings call transcripts, our data lake and
+  the web.
+- **Strategy Builder and backtesting.** Write rules visually or with AI.
+  Walk-forward backtests are graded only on unseen data, after costs, with a
+  Deflated Sharpe check that tightens as you test more variants.
+- **Kappa Data API and MCP.** Market data by API, with dataset versions you
+  can pin, and TradePolaris inside your AI workspace.
 
-The aim is to keep the evidence behind the idea, the rules behind the
-strategy, and the controls around execution connected as the strategy
-moves into use.
+Risk, research and backtests run on the same data. Broker-connected execution
+is the next layer.
 
 [tradepolaris.com →](https://tradepolaris.com)
 
